@@ -42,7 +42,7 @@ I'm a Full Stack Developer who builds production-grade, responsive web applicati
 |---|---|---|---|
 | **[Portfolio](https://github.com/VirenderVerma0/Portfolioo)** | Full-stack portfolio with JWT/OTP auth, admin dashboard with CRUD, Cloudinary uploads and GSAP/Three.js animations | Next.js, React, MongoDB, Tailwind | [View](https://virenderportfolio.vercel.app/) |
 | **[Weather App](https://github.com/VirenderVerma0/weather)** | Real-time weather for any city with search, dynamic icons and error handling | React.js, JavaScript, REST API | [View](https://gtweather.netlify.app/) |
-| **[School Web](https://github.com/VirenderVerma0/school-web)** | School management interface for students, classes and academic data | React.js, Tailwind CSS | – |
+| **[School Web](https://github.com/VirenderVerma0/school-web)** | School management interface for students, classes and academic data | React.js, Tailwind CSS | [View](https://schoolappl.netlify.app/) |
 
 ---
 
